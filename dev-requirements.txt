@@ -1,0 +1,4 @@
+-r dev-requirements-windows.txt
+pyenchant
+sphinxcontrib-spelling
+sphinx_rtd_theme
